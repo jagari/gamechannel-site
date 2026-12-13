@@ -4,7 +4,7 @@ fetch('https://api.github.com/repos/jagari/gamechannel-releases/releases/latest'
   .then(release => {
     const dmg = release?.assets?.find(a => a.name.endsWith('.dmg'));
     if (!dmg) return;
-    document.querySelector('[data-download]').href = dmg.browser_download_url;
+    document.querySelectorAll('[data-download]').forEach(a => (a.href = dmg.browser_download_url));
     document.querySelector('[data-version]').textContent = release.tag_name.replace(/^v/, '');
   })
   .catch(() => {});
@@ -13,7 +13,7 @@ fetch('https://api.github.com/repos/jagari/gamechannel-releases/releases/latest'
 const app = document.querySelector('.app');
 const play = app.querySelector('[data-play]');
 const status = app.querySelector('[data-status]');
-const kicker = app.querySelector('[data-kicker]');
+const labels = app.querySelectorAll('[data-kicker], [data-recent]');
 const steps = [...app.querySelectorAll('[data-step]')];
 const plan = [
   ['prepare', 1300, '게임 환경을 확인하고 있습니다.'],
@@ -30,7 +30,7 @@ function show(phase, text) {
     s.classList.toggle('done', i < now);
     s.classList.toggle('now', i === now);
   });
-  kicker.textContent = now < 0 ? '설치됨' : steps[now].textContent;
+  labels.forEach(l => (l.textContent = now < 0 ? '설치됨' : steps[now].textContent));
   play.textContent = phase === 'idle' ? '플레이' : phase === 'run' ? '중지' : '취소';
   status.textContent = text;
 }

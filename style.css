@@ -328,3 +328,58 @@ section.tight{padding-top:56px}
   .top .btn{display:none}
   .navmenu{margin-left:auto}
 }
+
+/* home v2: hero over a real game screen */
+.hero2{position:relative;display:flex;align-items:center;min-height:min(84vh,800px);padding:96px 0 120px;overflow:hidden;isolation:isolate}
+.hero2-bg{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:62% 50%;animation:heroIn 1.6s cubic-bezier(.2,.7,.2,1) both}
+@keyframes heroIn{from{transform:scale(1.06);opacity:0}to{transform:none;opacity:1}}
+.hero2-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(11,12,16,.95) 0%,rgba(11,12,16,.82) 34%,rgba(11,12,16,.25) 66%,rgba(11,12,16,.05) 100%),linear-gradient(0deg,var(--canvas) 0%,rgba(11,12,16,0) 28%)}
+.hero2 .wrap{position:relative}
+.hero2 .hero-copy{max-width:600px}
+.hero2 h1{text-shadow:0 2px 30px rgba(0,0,0,.5)}
+.hero2-caption{position:absolute;right:24px;bottom:28px;display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:rgba(11,12,16,.6);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.1);color:rgba(255,255,255,.82);font-size:.8rem;text-decoration:none}
+.hero2-caption::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green)}
+.hero2-caption:hover{color:#fff}
+
+/* home v2: three steps */
+.flow{list-style:none;padding:0;margin:56px 0 0;display:grid;gap:28px}
+.flow li{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:40px;align-items:center;padding:28px;border:1px solid var(--line);border-radius:18px;background:var(--side)}
+.flow .num{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:rgba(47,128,255,.16);color:var(--link);font-weight:780;margin-bottom:16px}
+.flow p{margin-top:10px;color:var(--text2)}
+.flow figure{border-radius:12px;overflow:hidden;border:1px solid var(--line);box-shadow:0 24px 60px -30px rgba(0,0,0,.9)}
+.flow img{display:block;width:100%;height:auto}
+.center-link{text-align:center;margin-top:30px}
+.center-link a{color:var(--link);font-weight:600;text-decoration:none}
+
+/* home v2: safety strip */
+.safe-strip{display:flex;align-items:center;gap:16px 20px;flex-wrap:wrap;padding:24px 26px;border:1px solid rgba(46,189,107,.3);border-radius:16px;background:rgba(46,189,107,.06);color:inherit;text-decoration:none;transition:border-color .15s}
+.safe-strip:hover{border-color:rgba(46,189,107,.55)}
+.safe-strip svg{width:34px;height:34px;color:var(--green);flex:none}
+.safe-strip p{flex:1;min-width:240px;color:var(--text2)}
+.safe-strip p b{color:var(--text)}
+
+/* photo viewer */
+.viewer{width:min(1200px,94vw);max-width:none;max-height:none;padding:0;border:0;background:transparent;color:var(--text);overflow:visible}
+.viewer::backdrop{background:rgba(5,6,9,.9);backdrop-filter:blur(6px)}
+.viewer figure{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line2);background:#000}
+.viewer img{display:block;width:100%;height:auto;max-height:78vh;object-fit:contain}
+.viewer figcaption{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 18px;background:var(--side)}
+.viewer figcaption b{font-size:1.05rem}
+.viewer figcaption small{color:var(--text3)}
+.viewer figcaption a{margin-left:auto;color:var(--link);font-weight:600;text-decoration:none}
+.viewer .vbtn{position:absolute;top:calc(50% - 28px);transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:1px solid var(--line2);background:rgba(20,22,28,.85);color:var(--text);font-size:1.4rem;cursor:pointer;display:grid;place-items:center}
+.viewer .vbtn:hover{background:var(--raised)}
+.viewer .prev{left:14px}.viewer .next{right:14px}
+.viewer .close{position:absolute;top:-52px;right:0;width:40px;height:40px;border-radius:50%;border:1px solid var(--line2);background:rgba(20,22,28,.85);color:var(--text);font-size:1.2rem;cursor:pointer}
+.game-card .img{cursor:zoom-in}
+
+@media (max-width:980px){
+  .hero2{min-height:auto;padding:64px 0 110px}
+  .hero2-shade{background:linear-gradient(0deg,var(--canvas) 0%,rgba(11,12,16,.86) 45%,rgba(11,12,16,.55) 100%)}
+  .hero2-bg{object-position:50% 50%}
+  .flow li{grid-template-columns:1fr;gap:20px;padding:22px}
+
+}
+@media (max-width:560px){
+  .hero2-caption{left:24px;right:auto;bottom:24px;font-size:.74rem}
+}

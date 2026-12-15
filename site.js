@@ -61,10 +61,59 @@ function card(g) {
   </a>`;
 }
 
+// 크게 보기: 카드를 누르면 사진을 화면 가득, 좌우로 넘기기
+let box;
+function viewer(list, start) {
+  let i = start;
+  if (!box) {
+    box = document.createElement('dialog');
+    box.className = 'viewer';
+    box.setAttribute('aria-label', '게임 화면 크게 보기');
+    box.innerHTML = `<figure><img alt=""><figcaption><b></b><span class="badge"></span><small></small><a>기록 보기 →</a></figcaption></figure>
+      <button class="vbtn prev" type="button" aria-label="이전">‹</button><button class="vbtn next" type="button" aria-label="다음">›</button>
+      <button class="close" type="button" aria-label="닫기">✕</button>`;
+    document.body.append(box);
+    box.addEventListener('click', e => { if (e.target === box) box.close(); });
+    box.querySelector('.close').addEventListener('click', () => box.close());
+    let x0 = null;
+    box.addEventListener('touchstart', e => (x0 = e.touches[0].clientX), { passive: true });
+    box.addEventListener('touchend', e => {
+      if (x0 === null) return;
+      const dx = e.changedTouches[0].clientX - x0; x0 = null;
+      if (Math.abs(dx) > 40) box.step(dx < 0 ? 1 : -1);
+    });
+    box.addEventListener('keydown', e => {
+      if (e.key === 'ArrowRight') box.step(1);
+      if (e.key === 'ArrowLeft') box.step(-1);
+    });
+  }
+  const show = () => {
+    const g = list[i];
+    const img = box.querySelector('img');
+    img.src = g.shot; img.alt = `${g.title} 실제 실행 화면`;
+    box.querySelector('b').textContent = g.title;
+    const badge = box.querySelector('.badge');
+    badge.className = `badge ${g.status}`; badge.textContent = STATUS[g.status];
+    box.querySelector('small').textContent = `${g.graphics} · ${day(g.date)}`;
+    box.querySelector('figcaption a').href = `compatibility.html#${g.id}`;
+  };
+  box.step = d => { i = (i + d + list.length) % list.length; show(); };
+  box.querySelector('.prev').onclick = () => box.step(-1);
+  box.querySelector('.next').onclick = () => box.step(1);
+  show();
+  box.showModal();
+}
+
 const tested = document.querySelector('[data-tested]');
 if (tested) {
   games.then(data => {
-    tested.innerHTML = data.games.filter(g => g.featured).slice(0, 8).map(card).join('');
+    const list = data.games.filter(g => g.featured && g.shot).slice(0, 8);
+    tested.innerHTML = list.map(card).join('');
+    tested.querySelectorAll('.game-card').forEach((a, i) => a.addEventListener('click', e => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || !window.HTMLDialogElement) return;
+      e.preventDefault();
+      viewer(list, i);
+    }));
   }).catch(() => { tested.innerHTML = '<p class="empty">기록을 불러오지 못했습니다. <a href="compatibility.html">호환성 페이지</a>에서 확인하세요.</p>'; });
 }
 

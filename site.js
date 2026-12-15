@@ -60,3 +60,26 @@ copy.addEventListener('click', async () => {
   }
   setTimeout(() => (copy.textContent = '복사'), 2000);
 });
+
+// 내려가면 부드럽게 나타나기, 실행 예시는 처음 보일 때 한 번 저절로 재생
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const items = document.querySelectorAll('.reveal');
+if (calm || !('IntersectionObserver' in window)) {
+  items.forEach(el => el.classList.add('in'));
+} else {
+  const seen = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('in');
+      seen.unobserve(e.target);
+    });
+  }, { rootMargin: '0px 0px -10% 0px' });
+  items.forEach(el => seen.observe(el));
+
+  const demo = new IntersectionObserver(entries => {
+    if (!entries[0].isIntersecting) return;
+    demo.disconnect();
+    setTimeout(() => { if (app.dataset.phase === 'idle') advance(0); }, 700);
+  }, { threshold: 0.6 });
+  demo.observe(app);
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>라이선스 · GameChannel</title>
+<meta name="description" content="GameChannel 이용 조건과 함께 쓰는 오픈소스 구성 요소의 라이선스.">
+<meta name="theme-color" content="#0B0C10">
+<meta property="og:title" content="라이선스 · GameChannel">
+<meta property="og:description" content="GameChannel 이용 조건과 함께 쓰는 오픈소스 구성 요소의 라이선스.">
+<meta property="og:image" content="https://jagari.github.io/gamechannel-site/assets/og.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jagari.github.io/gamechannel-site/license.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon.png" sizes="64x64">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/logo.svg" width="30" height="30" alt="">GameChannel</a>
+    <nav aria-label="주요 메뉴"><a href="features.html">기능</a><a href="compatibility.html">확인된 게임</a><a href="safety.html">안전</a><a href="install.html">설치 방법</a><a href="support.html">지원</a></nav>
+    <a class="btn primary" data-download href="https://github.com/jagari/gamechannel-releases/releases/latest">다운로드</a>
+    <details class="navmenu">
+      <summary aria-label="메뉴"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></summary>
+      <nav aria-label="주요 메뉴 (작은 화면)"><a href="features.html">기능</a><a href="compatibility.html">확인된 게임</a><a href="safety.html">안전</a><a href="install.html">설치 방법</a><a href="support.html">지원</a><a href="updates.html">업데이트</a><a href="notices.html">공지</a></nav>
+    </details>
+  </div>
+</header>
+
+<main>
+<section class="page-head wrap prose">
+    <span class="eyebrow">라이선스</span>
+    <h1>라이선스</h1>
+    <p class="meta"><span>시행일: 2026. 12. 15.</span></p>
+
+    <h2>GameChannel 이용 조건</h2>
+    <ul>
+      <li>GameChannel은 무료로 내려받아 쓸 수 있습니다. 공식 배포처는 <a href="https://github.com/jagari/gamechannel-releases/releases">GitHub 릴리스</a> 한 곳입니다.</li>
+      <li>GameChannel 앱의 저작권은 GameChannel 개발자에게 있습니다. 앱에 포함되거나 앱이 내려받는 오픈소스 구성 요소는 아래 표의 각 라이선스를 따릅니다.</li>
+      <li>GameChannel은 있는 그대로 제공됩니다. 법이 허용하는 범위에서, 특정 게임이 실행된다는 보증이나 사용 중 생긴 데이터 손실(세이브 파일 등)에 대한 책임을 지지 않습니다. 중요한 세이브는 따로 백업해 두세요.</li>
+      <li>게임과 스토어 계정 이용은 Steam, Epic Games, GOG, Battle.net 등 각 스토어와 게임의 약관을 따릅니다. 안티치트를 쓰는 온라인 게임은 호환되지 않거나 약관상 제한될 수 있습니다.</li>
+    </ul>
+
+    <h2>오픈소스 구성 요소</h2>
+    <p>앱이 처음 실행될 때 내려받는 게임 엔진(GC-Engine)은 아래 오픈소스로 만듭니다. 빌드 방법과 GameChannel이 더한 패치는 <a href="https://github.com/jagari/gc-engine">jagari/gc-engine</a>에 공개되어 있습니다.</p>
+    <div class="compare">
+      <table>
+        <thead><tr><th scope="col">구성 요소</th><th scope="col">하는 일</th><th scope="col">라이선스</th><th scope="col">원본 소스</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Wine 11.0</th><td>Windows 프로그램 실행</td><td>LGPL 2.1 이상</td><td><a href="https://gitlab.winehq.org/wine/wine">gitlab.winehq.org</a></td></tr>
+          <tr><th scope="row">DXMT 0.80</th><td>DirectX 11 → Metal 변환</td><td>LGPL 2.1 이상</td><td><a href="https://github.com/3Shain/dxmt">github.com/3Shain/dxmt</a></td></tr>
+          <tr><th scope="row">FreeType 2.13.3</th><td>글꼴 그리기</td><td>FreeType License 또는 GPL 2</td><td><a href="https://gitlab.freedesktop.org/freetype/freetype">freetype.org</a></td></tr>
+          <tr><th scope="row">GnuTLS 3.8.14</th><td>암호화 통신</td><td>LGPL 2.1 이상</td><td><a href="https://www.gnutls.org/">gnutls.org</a></td></tr>
+          <tr><th scope="row">Nettle 3.10.2</th><td>암호 계산</td><td>LGPL 3 이상 또는 GPL 2 이상</td><td><a href="https://www.lysator.liu.se/~nisse/nettle/">nettle</a></td></tr>
+          <tr><th scope="row">GMP 6.3.0</th><td>큰 수 계산</td><td>LGPL 3 이상 또는 GPL 2 이상</td><td><a href="https://gmplib.org/">gmplib.org</a></td></tr>
+          <tr><th scope="row">libtasn1 4.21.0</th><td>인증서 해석</td><td>LGPL 2.1 이상</td><td><a href="https://www.gnu.org/software/libtasn1/">gnu.org</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>앱 안에는 업데이트를 위해 <a href="https://github.com/sparkle-project/Sparkle">Sparkle</a> 2.10.1(MIT 계열 Sparkle License)이 들어 있습니다.</p>
+
+    <h2>포함하지 않지만 함께 쓰는 것</h2>
+    <ul>
+      <li><b>legendary</b>(Epic Games)와 <b>heroic-gogdl</b>(GOG): GPL 3.0. 사용자의 Mac에 설치되어 있을 때만 불러서 씁니다.</li>
+      <li><b>D3DMetal</b>: Apple의 Game Porting Toolkit에 포함된 구성 요소로, GameChannel이 배포하지 않습니다.</li>
+      <li><b>Steam, Battle.net</b> 클라이언트: 각 회사의 서버에서 직접 내려받아 설치하며, 각 회사의 약관을 따릅니다.</li>
+    </ul>
+
+    <h2>상표와 게임 화면</h2>
+    <p>이 사이트의 게임 화면은 개발자가 직접 구매한 게임을 GameChannel로 실행해 찍은 것으로, 호환성을 보여 주기 위해 씁니다. 게임 화면과 표지의 저작권은 각 게임 제작사에 있습니다. Steam, Windows, DirectX, Mac 등은 각 회사의 상표이며, GameChannel은 이 회사들과 관련이 없습니다. 게임 제작사가 화면 삭제를 원하시면 <a href="https://github.com/jagari/gamechannel-releases/issues">GitHub 이슈</a>로 알려 주세요.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div class="foot-brand">
+      <a class="brand" href="./"><img src="assets/logo.svg" width="26" height="26" alt="">GameChannel</a>
+      <p>이미 산 Steam 게임을 Apple Silicon Mac에서. 무료.</p>
+      <p class="ver">최신 버전 <span data-version>0.3.1</span></p>
+    </div>
+    <div class="foot-cols">
+      <div><h4>제품</h4><a href="features.html">기능</a><a href="compatibility.html">확인된 게임</a><a href="safety.html">안전</a><a href="updates.html">업데이트 내역</a></div>
+      <div><h4>도움</h4><a href="install.html">설치 방법</a><a href="support.html">지원 · 자주 묻는 질문</a><a href="notices.html">공지</a><a href="https://github.com/jagari/gamechannel-releases/issues">문제 알리기</a></div>
+      <div><h4>정보</h4><a href="license.html">라이선스</a><a href="privacy.html">개인정보처리방침</a><a href="https://github.com/jagari/gc-engine">게임 엔진 소스</a></div>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <p>© 2026 GameChannel. 게임 엔진은 오픈소스인 Wine과 DXMT로 만들었습니다.</p>
+    <p>GameChannel은 Valve, Epic Games, GOG, Blizzard, Microsoft, Apple과 관련이 없는 독립 프로젝트입니다. 게임 화면과 표지는 각 게임 제작사의 저작물이며, Steam, Windows, DirectX, Mac 등은 각 회사의 상표입니다.</p>
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>

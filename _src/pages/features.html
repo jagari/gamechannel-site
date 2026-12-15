@@ -1,0 +1,72 @@
+<!-- title: 기능 -->
+<!-- description: GameChannel이 Steam 라이브러리, 그래픽 변환, 한글 설정을 어떻게 대신 맞춰 주는지 소개합니다. -->
+<!-- nav: features -->
+  <section class="page-head wrap">
+    <span class="eyebrow">기능</span>
+    <h1>어려운 건 앱이 맡습니다</h1>
+    <p>Windows 게임을 Mac에서 돌리려면 원래 Wine, 그래픽 변환, 글꼴, Steam 설치를 하나하나 맞춰야 했습니다. GameChannel은 이 과정을 버튼 두 개로 줄였습니다.</p>
+    <div class="pillars">
+      <div class="pillar reveal">
+        <div class="copy">
+          <span class="num">1</span>
+          <h3>가진 게임이 그대로 보입니다</h3>
+          <p>Steam에 한 번 로그인하면 보유한 게임이 표지와 함께 라이브러리에 나타납니다. 설치를 누르면 Steam 창을 띄우지 않고 뒤에서 내려받습니다.</p>
+          <ul><li>Epic Games, GOG 계정도 연결</li><li>⌘K로 찾기, 초성 검색 지원</li></ul>
+        </div>
+        <figure class="pic"><img src="assets/shots/library.webp" width="1600" height="1000" alt="라이브러리 화면: 설치된 게임과 설치할 수 있는 게임" loading="lazy"></figure>
+      </div>
+      <div class="pillar flip reveal">
+        <div class="copy">
+          <span class="num">2</span>
+          <h3>플레이를 누르면 끝</h3>
+          <p>게임 파일을 읽어 DirectX 버전과 32·64비트를 확인하고, 맞는 그래픽 변환(DXMT, D3DMetal)을 골라 Mac의 Metal로 연결합니다. 켜지는 동안 어느 단계인지 보여 주고, 게임이 바로 꺼지면 원인과 해결 방법을 알려 줍니다.</p>
+          <ul><li>게임마다 설정을 바꿔도 게임 폴더는 건드리지 않음</li><li>성능 오버레이로 FPS 확인</li></ul>
+        </div>
+        <figure class="pic"><img src="assets/shots/detail.webp" width="1600" height="1000" alt="게임 화면: 플레이 버튼과 그래픽 설정" loading="lazy"></figure>
+      </div>
+      <div class="pillar reveal">
+        <div class="copy">
+          <span class="num">3</span>
+          <h3>한글이 깨지지 않습니다</h3>
+          <p>Mac의 한글 글꼴을 게임에 연결하고 한국어 지역 설정을 맞춥니다. 예전 방식의 한글(CP949)을 쓰는 오래된 게임도 설정 하나로 바꿀 수 있습니다.</p>
+        </div>
+        <figure class="pic"><img src="assets/shots/korean.webp" width="1280" height="720" alt="한글이 제대로 표시된 게임 화면" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="lead reveal">
+      <span class="eyebrow">그 밖에</span>
+      <h2>이런 것도 합니다</h2>
+    </div>
+    <div class="cards">
+      <div class="card reveal"><h3>여러 스토어</h3><p>Steam은 앱 안에서 설치하고, Epic Games와 GOG는 오픈소스 도구(legendary, gogdl)가 설치되어 있으면 연결합니다. Battle.net 설치 프로그램도 받아 줍니다.</p></div>
+      <div class="card reveal"><h3>켜지는 과정 표시</h3><p>엔진 준비, Steam 연결, 게임 창이 뜨기까지 지금 어느 단계인지 보여 줍니다.</p></div>
+      <div class="card reveal"><h3>원인 진단</h3><p>게임이 바로 꺼지면 실행 기록을 읽어 알려진 원인과 해결 방법을 제안합니다. 예를 들어 키 입력을 바꾸는 앱이 켜져 있으면 알려 줍니다.</p></div>
+      <div class="card reveal"><h3>성능 오버레이</h3><p>Metal 성능 표시로 FPS와 프레임 시간을 게임 위에 띄워 확인할 수 있습니다.</p></div>
+      <div class="card reveal"><h3>A/B 벤치마크</h3><p>설정 두 가지로 각각 실행해 보면, 기록을 비교해 더 나은 쪽을 추천합니다.</p></div>
+      <div class="card reveal"><h3>셰이더 보관</h3><p>게임이 만든 셰이더를 게임별로 보관해, 다음 실행 때 다시 만드느라 끊기는 일을 줄입니다.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap" id="why">
+    <div class="lead reveal">
+      <span class="eyebrow">다른 방법과 비교</span>
+      <h2>가장 가벼운 방법</h2>
+      <p>Windows를 통째로 설치하거나 설정을 하나하나 찾아다닐 필요가 없습니다.</p>
+    </div>
+    <div class="compare reveal">
+      <table>
+        <thead><tr><th scope="col"><span class="sr">항목</span></th><th scope="col" class="us">GameChannel</th><th scope="col">Windows 가상 머신</th><th scope="col">직접 설정 (Wine 등)</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">비용</th><td class="us">무료</td><td>Windows 라이선스, 가상화 프로그램</td><td>무료</td></tr>
+          <tr><th scope="row">준비</th><td class="us">앱 하나, 엔진은 앱이 설치</td><td>Windows 설치와 업데이트 (수십 GB)</td><td>터미널 명령과 설정 파일</td></tr>
+          <tr><th scope="row">Steam 라이브러리</th><td class="us">그대로 보이고 앱 안에서 설치</td><td>Windows 안에서 Steam 따로 설치</td><td>직접 설치하고 연결</td></tr>
+          <tr><th scope="row">한글</th><td class="us">글꼴과 지역 설정을 앱이 준비</td><td>Windows와 같음</td><td>글꼴·인코딩 직접 설정</td></tr>
+          <tr><th scope="row">내 Mac 파일</th><td class="us">게임 폴더 밖은 막음</td><td>공유 설정에 따름</td><td>보통 홈 폴더 전체가 열려 있음</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="swipe">옆으로 밀어 다른 방법과 비교해 보세요.</p>
+  </section>

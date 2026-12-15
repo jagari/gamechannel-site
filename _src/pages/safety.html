@@ -1,0 +1,53 @@
+<!-- title: 안전 -->
+<!-- description: GameChannel은 Windows 게임이 내 Mac 파일에 접근하지 못하게 막고, 게임과 엔진 원본을 건드리지 않습니다. -->
+<!-- banner: safety -->
+<!-- nav: safety -->
+  <section class="page-head wrap">
+    <span class="eyebrow">안전</span>
+    <h1>게임은 내 파일을 볼 수 없습니다</h1>
+    <p>Windows 게임은 Mac에서 원래 사용자 권한으로 실행되어, 막지 않으면 홈 폴더 전체를 읽을 수 있습니다. GameChannel은 게임마다 필요한 곳만 열어 줍니다.</p>
+  </section>
+
+  <section class="wrap tight">
+    <div class="pillar reveal">
+      <div class="copy">
+        <h2>내 Mac과 게임 사이에 벽을 둡니다</h2>
+        <p>Windows 게임은 자기 환경과 게임 폴더만 봅니다. 문서, 바탕화면, 다운로드, 사진 같은 Mac의 파일과 외장 디스크는 macOS 샌드박스가 막습니다.</p>
+        <ul>
+          <li>게임이 막힌 곳에 접근하다 꺼지면 무엇이 막혔는지 알려 줌</li>
+          <li>Steam·Battle.net 설치 파일은 제작사 서명을 확인한 뒤에만 실행</li>
+          <li>어떤 폴더가 열려 있는지 설정에서 언제든 확인</li>
+        </ul>
+      </div>
+      <figure class="pic"><img src="assets/shots/protection.webp" width="1600" height="1000" alt="설정의 파일 보호 상태: 분리됨, 샌드박스 켜짐" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="lead reveal">
+      <span class="eyebrow">어떻게 지키나요</span>
+      <h2>네 겹으로 막습니다</h2>
+    </div>
+    <div class="cards two">
+      <div class="card reveal"><span class="num">1</span><h3>macOS 샌드박스</h3><p>게임은 항상 샌드박스 안에서 켜집니다. 열리는 곳은 보틀(게임용 Windows 환경), 게임 폴더, 게임 엔진, 셰이더 보관함뿐입니다. 홈 폴더와 외장 디스크는 닫혀 있습니다.</p></div>
+      <div class="card reveal"><span class="num">2</span><h3>보틀 분리</h3><p>보틀에는 Mac 전체로 통하는 드라이브(Z:)가 없고, 문서·바탕화면·다운로드 폴더도 Mac과 따로 둡니다. 보틀 밖에 있는 게임은 그 게임 폴더 하나만 연결합니다.</p></div>
+      <div class="card reveal"><span class="num">3</span><h3>원본은 그대로</h3><p>그래픽 변환 파일을 보틀이나 게임 폴더에 복사해 넣지 않습니다. 실행할 때마다 엔진의 복제본(APFS 복제)에 얹어 쓰기 때문에, 엔진·보틀·게임 원본은 바뀌지 않습니다.</p></div>
+      <div class="card reveal"><span class="num">4</span><h3>서명 확인</h3><p>앱이 내려받는 Steam·Battle.net 설치 프로그램은 제작사 서명을 확인한 뒤에만 실행합니다. 앱 업데이트도 개발자 서명이 맞아야 설치됩니다.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="pillar reveal">
+      <div class="copy">
+        <span class="eyebrow">직접 확인하기</span>
+        <h2>무엇이 열려 있는지 볼 수 있습니다</h2>
+        <p><b>설정 → 보틀 &amp; 한글 케어</b>의 <b>파일 보호</b>에서 보틀이 Mac 파일과 분리되어 있는지, 샌드박스가 켜져 있는지, 보틀 밖 어느 폴더가 연결되어 있는지 보여 줍니다.</p>
+        <p>게임이 막힌 곳에 접근하다 꺼지면, 무엇이 막혔는지 실행 기록에 남기고 알려 줍니다.</p>
+      </div>
+      <div class="note-box">
+        <h3>공증은 아직 하지 않았습니다</h3>
+        <p>처음 열 때 macOS가 경고하는 것은 Apple 개발자 등록(공증)을 아직 하지 않은 개인 프로젝트이기 때문입니다. 공식 다운로드는 <a href="https://github.com/jagari/gamechannel-releases/releases">GitHub 릴리스</a> 한 곳뿐이니, 다른 곳에서 받은 파일은 열지 마세요.</p>
+        <p><a href="install.html">처음 여는 방법 보기 →</a></p>
+      </div>
+    </div>
+  </section>

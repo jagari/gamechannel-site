@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GameChannel: 이미 산 Steam 게임을 Mac에서</title>
-<meta name="description" content="Windows 설치 없이, 이미 산 Steam 게임을 Apple Silicon Mac에서 실행하는 무료 앱. 한글 설정과 파일 보호까지.">
-<meta name="theme-color" content="#0E0F12">
-<meta property="og:title" content="GameChannel">
-<meta property="og:description" content="Windows 설치 없이, 이미 산 Steam 게임을 Mac에서. 무료.">
+<meta name="description" content="이미 산 Steam 게임을 Apple Silicon Mac에서 실행하는 무료 앱. Windows 설치 없이, 설정 없이, 내 Mac 파일은 안전하게.">
+<meta name="theme-color" content="#0B0C10">
+<meta property="og:title" content="GameChannel: 이미 산 Steam 게임을 Mac에서">
+<meta property="og:description" content="이미 산 Steam 게임을 Apple Silicon Mac에서 실행하는 무료 앱. Windows 설치 없이, 설정 없이, 내 Mac 파일은 안전하게.">
 <meta property="og:image" content="https://jagari.github.io/gamechannel-site/assets/og.png">
-<meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://jagari.github.io/gamechannel-site/">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon.png" sizes="64x64">
 <link rel="apple-touch-icon" href="assets/icon.png">
@@ -21,223 +21,112 @@
 <body>
 
 <header class="top">
-  <a class="brand" href="#top"><img src="assets/logo.svg" width="34" height="34" alt="">GameChannel</a>
-  <nav aria-label="주요 메뉴">
-    <a href="#why">왜 GameChannel</a><a href="#play">실행</a><a href="#features">기능</a><a href="#install">설치 방법</a><a href="#faq">질문</a>
-  </nav>
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/logo.svg" width="30" height="30" alt="">GameChannel</a>
+    <nav aria-label="주요 메뉴"><a href="features.html">기능</a><a href="compatibility.html">확인된 게임</a><a href="safety.html">안전</a><a href="install.html">설치 방법</a><a href="support.html">지원</a></nav>
+    <a class="btn primary" data-download href="https://github.com/jagari/gamechannel-releases/releases/latest">다운로드</a>
+    <details class="navmenu">
+      <summary aria-label="메뉴"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></summary>
+      <nav aria-label="주요 메뉴 (작은 화면)"><a href="features.html">기능</a><a href="compatibility.html">확인된 게임</a><a href="safety.html">안전</a><a href="install.html">설치 방법</a><a href="support.html">지원</a><a href="updates.html">업데이트</a><a href="notices.html">공지</a></nav>
+    </details>
+  </div>
 </header>
 
-<main id="top">
-  <section class="hero">
-    <img class="hero-art" src="assets/hero-night-sea.webp" alt="" fetchpriority="high">
-    <div class="hero-copy wrap">
-      <h1 class="rise">이미 산 Steam 게임,<br>이제 Mac에서 하세요</h1>
-      <p class="rise">Windows도, 가상 머신도 필요 없습니다. GameChannel을 열고 Steam에 로그인하면 내 라이브러리가 그대로 나타납니다.</p>
-      <ul class="reasons rise" aria-label="GameChannel의 특징">
-        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>무료</li>
-        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Windows 설치 없이</li>
-        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>한글이 깨지지 않게</li>
-        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>내 Mac 파일은 안전하게</li>
-      </ul>
-    </div>
-  </section>
-
-  <div class="action wrap">
-    <a class="btn primary shine" data-download href="https://github.com/jagari/gamechannel-releases/releases/latest">
-      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5v8m0 0L4.8 6.3M8 9.5l3.2-3.2M2.5 13.5h11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      Mac용 다운로드
-    </a>
-    <dl class="meta">
-      <div><dt>버전</dt><dd data-version>0.3.1</dd></div>
-      <div><dt>Mac</dt><dd>Apple Silicon (M1 이상)</dd></div>
-      <div><dt>macOS</dt><dd>14 이상</dd></div>
-      <div><dt>가격</dt><dd>무료</dd></div>
-    </dl>
-    <a class="quiet" href="#install">처음 여는 방법 보기</a>
-  </div>
-
-  <section class="why wrap" id="why">
-    <div class="lead reveal">
-      <h2>Mac에서 Windows 게임을 하는 가장 가벼운 방법</h2>
-      <p>Windows를 통째로 설치하거나 설정을 하나하나 찾아다닐 필요가 없습니다. 게임에 필요한 것만 앱이 준비합니다.</p>
-    </div>
-    <div class="compare reveal">
-      <table>
-        <thead><tr><th scope="col"><span class="sr">항목</span></th><th scope="col" class="us">GameChannel</th><th scope="col">Windows 가상 머신</th><th scope="col">직접 설정 (Wine 등)</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">비용</th><td class="us">무료</td><td>Windows 라이선스, 가상화 프로그램</td><td>무료</td></tr>
-          <tr><th scope="row">준비</th><td class="us">앱 하나, 엔진은 앱이 설치</td><td>Windows 설치와 업데이트 (수십 GB)</td><td>터미널 명령과 설정 파일</td></tr>
-          <tr><th scope="row">Steam 라이브러리</th><td class="us">그대로 보이고 앱 안에서 설치</td><td>Windows 안에서 Steam 따로 설치</td><td>직접 설치하고 연결</td></tr>
-          <tr><th scope="row">한글</th><td class="us">글꼴과 지역 설정을 앱이 준비</td><td>Windows와 같음</td><td>글꼴·인코딩 직접 설정</td></tr>
-          <tr><th scope="row">내 Mac 파일</th><td class="us">게임 폴더 밖은 막음</td><td>공유 설정에 따름</td><td>보통 홈 폴더 전체가 열려 있음</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="swipe">옆으로 밀어 다른 방법과 비교해 보세요.</p>
-  </section>
-
-  <section class="play wrap" id="play">
-    <div class="lead reveal">
-      <h2>플레이를 누르면, 지금 무슨 일이 일어나는지 보입니다</h2>
-      <p>Steam 게임은 켜지기까지 10초에서 1분쯤 걸리기도 합니다. GameChannel은 게임 창이 뜰 때까지 어느 단계인지 알려 주고, 그 전에는 언제든 취소할 수 있습니다. 아래에서 직접 눌러 보세요.</p>
-    </div>
-
-    <div class="app reveal" data-phase="idle">
-      <aside class="side" aria-hidden="true">
-        <span class="lights"><i></i><i></i><i></i></span>
-        <span class="side-brand"><img src="assets/logo.svg" width="22" height="22" alt="">GameChannel</span>
-        <span class="side-search">빠른 검색<kbd>⌘K</kbd></span>
-        <span>스토어</span><span class="on">라이브러리</span><span>스토어 둘러보기</span><span>설정</span>
-        <div class="recent">바로 실행
-          <b>밤항로<small data-recent>설치됨</small></b><b>붉은 광맥<small>오늘 · 18분</small></b><b>사막 랠리<small>어제 · 42분</small></b>
-        </div>
-        <div class="engine"><b>GC-Engine v1.2.0</b><small>Steam 연결됨</small></div>
-      </aside>
-      <div class="app-main">
-        <div class="app-hero">
-          <img src="assets/hero-night-sea.webp" width="1536" height="864" alt="" loading="lazy" class="app-art">
-          <div class="app-title">
-            <img src="assets/hero-night-sea.webp" width="1536" height="864" alt="" loading="lazy">
-            <div><span class="kicker" data-kicker>설치됨</span><strong>밤항로</strong></div>
-          </div>
-          <div class="game-window" aria-hidden="true"><span class="lights"><i></i><i></i><i></i>밤항로</span><img src="assets/hero-night-sea.webp" width="1536" height="864" alt="" loading="lazy"></div>
-        </div>
-        <div class="app-bar">
-          <button class="btn primary" type="button" data-play>플레이</button>
-          <ol class="phases" aria-hidden="true">
-            <li data-step="prepare">준비 중</li><li data-step="steam">Steam 연결 중</li><li data-step="start">시작 중</li><li data-step="run">실행 중</li>
-          </ol>
-        </div>
-        <p class="status" role="status" data-status>플레이를 누르면 시작합니다.</p>
-        <div class="shelf" aria-hidden="true">
-          <figure><img src="assets/game-cave.webp" width="800" height="450" alt="" loading="lazy"><figcaption>붉은 광맥<small>Steam · 64비트</small></figcaption></figure>
-          <figure><img src="assets/game-track.webp" width="800" height="450" alt="" loading="lazy"><figcaption>사막 랠리<small>Steam · 64비트</small></figcaption></figure>
-          <figure><img src="assets/game-garden.webp" width="800" height="450" alt="" loading="lazy"><figcaption>언덕 위 정원<small>Steam · 32비트</small></figcaption></figure>
-        </div>
-      </div>
-    </div>
-    <p class="note">실제 앱 화면을 본떠 만든 체험용 예시입니다. 게임은 가상의 작품이고, 실제 실행 시간보다 짧게 보여 줍니다.</p>
-  </section>
-
-  <section class="features wrap" id="features">
-    <h2>설치부터 실행까지 앱 하나에서</h2>
-
-    <div class="feature reveal">
-      <div class="copy">
-        <h3>가진 게임이 그대로 보입니다</h3>
-        <p>Steam에 로그인하면 보유한 게임이 라이브러리에 나타납니다. 설치도 앱 안에서 진행되고 Steam 창을 따로 열 필요가 없습니다. Epic Games와 GOG 계정도 연결할 수 있습니다.</p>
-      </div>
-      <div class="visual lib" aria-hidden="true">
-        <div class="card"><img src="assets/hero-night-sea.webp" width="1536" height="864" alt="" loading="lazy"><p><b>밤항로<small class="ok">설치됨</small></b><span class="chip">플레이</span></p></div>
-        <div class="card active"><img src="assets/game-cave.webp" width="800" height="450" alt="" loading="lazy"><p><b>붉은 광맥<small class="info">설치 중 68%</small></b></p><i class="bar"></i></div>
-        <div class="line"><img src="assets/game-track.webp" width="800" height="450" alt="" loading="lazy"><b>사막 랠리<small>설치 가능</small></b><span>설치</span></div>
-        <div class="line"><img src="assets/game-garden.webp" width="800" height="450" alt="" loading="lazy"><b>언덕 위 정원<small>설치 가능</small></b><span>설치</span></div>
-      </div>
-    </div>
-
-    <div class="feature wide reveal">
-      <div class="copy">
-        <h3>그래픽 변환은 알아서 고릅니다</h3>
-        <p>게임 파일을 읽어 어떤 DirectX를 쓰는지 확인하고, 맞는 방식으로 Mac의 Metal에 연결합니다. 게임마다 직접 바꿀 수도 있습니다.</p>
-      </div>
-      <table>
-        <thead><tr><th scope="col">게임이 쓰는 것</th><th scope="col">변환</th><th scope="col">Mac 화면</th><th scope="col">준비</th></tr></thead>
-        <tbody>
-          <tr><td>DirectX 10·11</td><td>DXMT</td><td>Metal</td><td>앱이 설치 (32비트 게임 포함)</td></tr>
-          <tr><td>DirectX 12</td><td>Apple D3DMetal</td><td>Metal</td><td>Apple에서 받은 Game Porting Toolkit을 설정에서 추가</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="feature flip reveal">
-      <div class="copy">
-        <h3>게임 환경을 덮어쓰지 않습니다</h3>
-        <p>그래픽 구성 요소를 게임 폴더나 Windows 환경에 복사하지 않고, 실행할 때만 연결합니다. 설정을 바꿔 보다 잘 안 되면 되돌리기만 하면 됩니다.</p>
-      </div>
-      <div class="visual layers" aria-hidden="true">
-        <div class="dash"><b>그래픽 변환</b><small>실행할 때만 연결</small></div>
-        <div><b>게임 폴더와 Windows 환경</b><small>바꾸지 않음</small></div>
-      </div>
-    </div>
-
-    <div class="feature reveal">
-      <div class="copy">
-        <h3>한글이 깨지지 않게 준비합니다</h3>
-        <p>Mac의 한글 글꼴을 연결하고 게임에 맞는 한국어 설정을 고를 수 있습니다. 예전 방식의 한글(CP949)을 쓰는 오래된 게임용 설정도 있습니다.</p>
-      </div>
-      <div class="visual hangul" aria-hidden="true">
-        <div><small>글꼴이 없을 때</small><b>□□□ □□ □□</b></div>
-        <div class="good"><small>글꼴을 연결한 뒤</small><b>밤항로 출항 준비</b></div>
-      </div>
-    </div>
-
-    <div class="feature flip reveal">
-      <div class="copy">
-        <h3>키보드로도 고를 수 있습니다</h3>
-        <p><kbd>⌘K</kbd>로 게임을 찾을 때 초성만 입력해도 됩니다. 라이브러리에서는 방향키로 고르고 <kbd>Return</kbd>으로 열고 <kbd>Space</kbd>로 실행합니다.</p>
-      </div>
-      <div class="visual search" aria-hidden="true">
-        <p class="field">ㅇㄷ<kbd>esc</kbd></p>
-        <div class="line hit"><img src="assets/game-garden.webp" width="800" height="450" alt="" loading="lazy"><b>언덕 위 정원<small>설치됨 · Steam</small></b><span>⌘↵ 실행</span></div>
-        <p class="keys"><span><kbd>↑↓</kbd> 이동</span><span><kbd>↵</kbd> 열기</span></p>
-      </div>
-    </div>
-
-    <div class="feature reveal" id="protection">
-      <div class="copy">
-        <h3>게임은 내 파일을 볼 수 없습니다</h3>
-        <p>Windows 게임은 자기 환경과 게임 폴더만 볼 수 있습니다. 문서, 바탕화면, 다운로드 같은 Mac의 다른 파일과 외장 디스크는 macOS 샌드박스가 막습니다. 게임이 막힌 곳에 접근하다 꺼지면 무엇이 막혔는지 알려 줍니다.</p>
-        <p>Steam과 Battle.net 설치 파일은 제작사의 서명을 확인한 뒤에만 실행합니다.</p>
-      </div>
-      <div class="visual guard" aria-hidden="true">
-        <div class="open"><b>게임 폴더</b><small>열림</small></div>
-        <div><b>문서</b><small>막힘</small></div>
-        <div><b>바탕화면 · 다운로드</b><small>막힘</small></div>
-        <div><b>외장 디스크</b><small>막힘</small></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="install" id="install">
+<main>
+<section class="hero2">
+    <img class="hero2-bg" src="assets/shots/hero-bg.webp" width="2400" height="1257" alt="" fetchpriority="high">
+    <div class="hero2-shade" aria-hidden="true"></div>
     <div class="wrap">
-      <h2>설치 방법</h2>
-      <p class="sub">GameChannel은 아직 Apple 공증을 받지 않아, 처음 열 때 macOS가 한 번 막습니다. 아래 과정은 처음 한 번만 하면 됩니다.</p>
-      <ol class="steps">
-        <li><div aria-hidden="true" class="pic drag"><span><img src="assets/icon.png" width="52" height="52" alt="">GameChannel</span><svg viewBox="0 0 40 16"><path d="M2 8h34m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><svg class="folder" viewBox="0 0 52 52"><path d="M4 14a5 5 0 0 1 5-5h10l5 6h19a5 5 0 0 1 5 5v19a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5Z" fill="#3C86D8"/><path d="M4 21h44v18a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5Z" fill="#62A8F0"/></svg>응용 프로그램</span></div><h3>응용 프로그램으로 옮기기</h3><p>내려받은 DMG를 열고 GameChannel을 <b>응용 프로그램</b> 폴더로 끌어다 놓습니다.</p></li>
-        <li><div aria-hidden="true" class="pic dialog"><b>‘GameChannel’을(를) 열 수 없음</b><span class="yes">완료</span><span class="no">휴지통으로 이동</span></div><h3>한 번 열어 보기</h3><p>GameChannel을 엽니다. 열 수 없다는 안내가 나오면 <b>완료</b>를 누릅니다. <b>휴지통으로 이동</b>은 누르지 마세요.</p></li>
-        <li><div aria-hidden="true" class="pic privacy"><b>개인정보 보호 및 보안</b><p>‘GameChannel’이(가) 차단되었습니다.<span class="yes">그래도 열기</span></p></div><h3>그래도 열기</h3><p><b>시스템 설정 → 개인정보 보호 및 보안</b> 아래쪽에서 <b>그래도 열기</b>를 누르고 Mac 암호를 입력합니다.</p></li>
-        <li><div aria-hidden="true" class="pic engine-pic"><b>게임 엔진 설치 중</b><i class="bar"></i></div><h3>게임 엔진 설치하기</h3><p>앱의 안내에 따라 게임 엔진(약 120MB)을 설치하고 Steam에 로그인하면 준비가 끝납니다.</p></li>
-      </ol>
-      <div class="rosetta">
-        <p><b>Rosetta 2가 필요합니다.</b> 아직 없다면 앱이 알려 드리고, 동의하면 바로 설치합니다. 터미널에서 직접 설치할 수도 있습니다.</p>
-        <div class="cmd"><code id="cmd">softwareupdate --install-rosetta</code><button class="btn" type="button" data-copy>복사</button></div>
+      <div class="hero-copy">
+        <span class="eyebrow rise">Apple Silicon Mac용 · 무료</span>
+        <h1 class="rise d1">이미 산 <span class="nw">Steam 게임,</span><br>이제 Mac에서</h1>
+        <p class="rise d2">Steam에 로그인하면 내 라이브러리가 그대로 나타납니다. 설치를 누르고, 플레이를 누르면 끝. Windows도 설정 파일도 필요 없고, 게임은 내 Mac 파일을 볼 수 없습니다.</p>
+        <div class="cta rise d3">
+          <a class="btn primary big shine" data-download href="https://github.com/jagari/gamechannel-releases/releases/latest">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5v8m0 0L4.8 6.3M8 9.5l3.2-3.2M2.5 13.5h11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Mac용 다운로드
+          </a>
+          <small>버전 <span data-version>0.3.1</span> · M1 이상 · macOS 14 이상<br><a href="install.html">처음 여는 방법</a></small>
+        </div>
+        <ul class="points rise d3">
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Steam 창 없이 설치</li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>그래픽 설정 자동</li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>한글 그대로</li>
+        </ul>
       </div>
     </div>
+    <a class="hero2-caption" href="compatibility.html#deep-rock-galactic">딥 락 갤럭틱 · M1 Pro에서 GameChannel로 실행한 실제 화면</a>
   </section>
 
-  <section class="faq wrap" id="faq">
-    <h2>자주 묻는 질문</h2>
-    <div>
-      <details open><summary>모든 Windows 게임이 되나요?</summary><p>아닙니다. 게임마다 결과가 다릅니다. 특히 안티치트를 쓰는 온라인 게임은 실행되지 않는 경우가 많습니다. 구매하기 전이라면 Steam의 환불 조건을 먼저 확인하세요.</p></details>
-      <details><summary>게임도 무료인가요?</summary><p>GameChannel은 무료지만 게임은 포함되어 있지 않습니다. Steam 같은 스토어에서 직접 구매했거나 무료로 받은 게임을 실행합니다.</p></details>
-      <details><summary>게임이 내 파일을 읽을 수 있나요?</summary><p>아니요. Windows 게임은 자기 환경과 게임 폴더 밖의 Mac 파일에 접근할 수 없습니다. 어떤 폴더가 연결되어 있는지는 설정 → 보틀에서 확인할 수 있습니다.</p></details>
-      <details><summary>Intel Mac에서도 되나요?</summary><p>아니요. M1 이상의 Apple Silicon Mac과 macOS 14 이상이 필요합니다.</p></details>
-      <details><summary>업데이트는 어떻게 하나요?</summary><p>앱이 새 버전을 확인해 알려 줍니다. 메뉴 막대의 GameChannel → 업데이트 확인에서 직접 확인할 수도 있습니다. 게임 엔진은 설정 → 엔진에서 업데이트합니다.</p></details>
-      <details><summary>문제가 생기면 어떻게 하나요?</summary><p>게임이 바로 꺼지면 앱이 실행 기록을 분석해 원인과 해결 방법을 제안합니다. <a href="https://github.com/jagari/gamechannel-releases/issues">GitHub에 문제를 남겨</a> 주셔도 됩니다.</p></details>
+  <section class="wrap" id="how">
+    <div class="lead center reveal">
+      <span class="eyebrow">이렇게 씁니다</span>
+      <h2>로그인, 설치, 플레이</h2>
+      <p>Wine, 그래픽 변환, 한글 글꼴 같은 준비는 앱이 알아서 합니다. 직접 하는 일은 세 가지뿐입니다.</p>
     </div>
+    <ol class="flow">
+      <li class="reveal">
+        <div class="copy"><span class="num">1</span><h3>로그인하면 내 게임이 보입니다</h3><p>Steam에 한 번 로그인하면 이미 산 게임이 표지와 함께 라이브러리에 나타납니다.</p></div>
+        <figure><img src="assets/shots/step-library.webp" width="1400" height="378" alt="라이브러리: 설치된 게임이 표지와 함께 나열된 화면" loading="lazy"></figure>
+      </li>
+      <li class="reveal">
+        <div class="copy"><span class="num">2</span><h3>설치를 누르면 뒤에서 받습니다</h3><p>Steam 창을 띄우지 않고 앱 안에서 내려받습니다.</p></div>
+        <figure><img src="assets/shots/step-install.webp" width="1400" height="436" alt="아직 설치하지 않은 게임 화면의 Steam에서 설치 버튼" loading="lazy"></figure>
+      </li>
+      <li class="reveal">
+        <div class="copy"><span class="num">3</span><h3>플레이를 누르면 켜집니다</h3><p>게임에 맞는 그래픽 변환과 한글 설정을 앱이 골라 적용합니다. 바꾸고 싶으면 바로 아래에서 고를 수 있습니다.</p></div>
+        <figure><img src="assets/shots/step-play.webp" width="1400" height="436" alt="설치된 게임 화면의 플레이 버튼과 자동 백엔드 DXMT" loading="lazy"></figure>
+      </li>
+    </ol>
+    <p class="center-link reveal"><a href="features.html">기능 더 보기 →</a></p>
   </section>
 
-  <section class="end wrap">
-    <div><h2>오늘 밤엔 Mac에서 플레이하세요</h2><p>무료 · Apple Silicon(M1 이상) · macOS 14 이상</p></div>
-    <a class="btn primary shine" data-download href="https://github.com/jagari/gamechannel-releases/releases/latest">Mac용 다운로드</a>
+  <section class="proof wrap" id="tested">
+    <div class="proof-head reveal">
+      <div class="lead">
+        <span class="eyebrow">직접 해 본 게임</span>
+        <h2>말보다 화면으로 보여 드립니다</h2>
+        <p>아래 게임은 개발자가 M1 Pro Mac에서 GameChannel로 직접 설치하고 실행해 본 결과입니다. 안 되는 게임도 그대로 적었습니다.</p>
+      </div>
+      <a class="btn" href="compatibility.html">모든 기록 보기 →</a>
+    </div>
+    <div class="tested reveal" data-tested aria-live="polite"></div>
+  </section>
+
+  <section class="wrap">
+    <a class="safe-strip reveal" href="safety.html">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 4.5 5.6v6.1c0 4.6 3.2 8.2 7.5 9.5 4.3-1.3 7.5-4.9 7.5-9.5V5.6L12 2.8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m8.6 12.2 2.4 2.4 4.4-4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <p><b>게임은 내 파일을 볼 수 없습니다.</b> Windows 게임은 자기 환경과 게임 폴더만 보고, 문서·사진·외장 디스크는 macOS 샌드박스가 막습니다.</p>
+      <span class="more">어떻게 지키는지 →</span>
+    </a>
+  </section>
+
+  <section class="end">
+    <div class="wrap">
+      <img src="assets/icon.png" width="84" height="84" alt="">
+      <h2>오늘 밤엔 Mac에서 플레이하세요</h2>
+      <p>무료 · Apple Silicon(M1 이상) · macOS 14 이상 · <a href="install.html">처음 여는 방법</a></p>
+      <a class="btn primary big shine" data-download href="https://github.com/jagari/gamechannel-releases/releases/latest">Mac용 다운로드</a>
+    </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap">
-    <p class="links"><a href="https://github.com/jagari/gamechannel-releases/releases">업데이트 내역</a><a href="https://github.com/jagari/gc-engine">게임 엔진 소스</a><a href="https://github.com/jagari/gamechannel-releases/issues">문제 알리기</a></p>
-    <p>게임 엔진은 오픈소스인 Wine과 DXMT로 만들었습니다.</p>
-    <p>GameChannel은 Valve, Epic Games, GOG, Microsoft, Apple과 관련이 없는 독립 프로젝트입니다. Steam, Windows, DirectX, Mac 등은 각 회사의 상표입니다.</p>
+  <div class="wrap foot">
+    <div class="foot-brand">
+      <a class="brand" href="./"><img src="assets/logo.svg" width="26" height="26" alt="">GameChannel</a>
+      <p>이미 산 Steam 게임을 Apple Silicon Mac에서. 무료.</p>
+      <p class="ver">최신 버전 <span data-version>0.3.1</span></p>
+    </div>
+    <div class="foot-cols">
+      <div><h4>제품</h4><a href="features.html">기능</a><a href="compatibility.html">확인된 게임</a><a href="safety.html">안전</a><a href="updates.html">업데이트 내역</a></div>
+      <div><h4>도움</h4><a href="install.html">설치 방법</a><a href="support.html">지원 · 자주 묻는 질문</a><a href="notices.html">공지</a><a href="https://github.com/jagari/gamechannel-releases/issues">문제 알리기</a></div>
+      <div><h4>정보</h4><a href="license.html">라이선스</a><a href="privacy.html">개인정보처리방침</a><a href="https://github.com/jagari/gc-engine">게임 엔진 소스</a></div>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <p>© 2026 GameChannel. 게임 엔진은 오픈소스인 Wine과 DXMT로 만들었습니다.</p>
+    <p>GameChannel은 Valve, Epic Games, GOG, Blizzard, Microsoft, Apple과 관련이 없는 독립 프로젝트입니다. 게임 화면과 표지는 각 게임 제작사의 저작물이며, Steam, Windows, DirectX, Mac 등은 각 회사의 상표입니다.</p>
   </div>
 </footer>
 <script src="site.js"></script>

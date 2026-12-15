@@ -1,0 +1,45 @@
+<!-- title: 설치 방법 -->
+<!-- description: GameChannel을 내려받아 처음 열고, 게임 엔진을 설치하기까지의 순서. macOS 경고를 넘기는 방법도 그림으로 안내합니다. -->
+<!-- banner: install -->
+<!-- nav: install -->
+  <section class="page-head wrap">
+    <span class="eyebrow">설치 방법</span>
+    <h1>처음 한 번만, 2분이면 됩니다</h1>
+    <p>내려받기부터 첫 게임 실행 전까지의 순서입니다.</p>
+    <ul class="reqs">
+      <li><b>Mac</b>Apple Silicon (M1 이상)</li>
+      <li><b>macOS</b>14 Sonoma 이상</li>
+      <li><b>Rosetta 2</b>없으면 앱이 설치를 도와줍니다</li>
+      <li><b>저장 공간</b>게임 엔진 약 120MB + 게임 용량</li>
+    </ul>
+    <div class="cta"><a class="btn primary big shine" data-download href="https://github.com/jagari/gamechannel-releases/releases/latest">Mac용 다운로드</a><small>버전 <span data-version>0.3.1</span> · GitHub 릴리스에서 받습니다</small></div>
+  </section>
+
+  <section class="install tight">
+    <div class="wrap">
+      <div class="why-warning">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 20h19L12 3Zm0 6v5m0 3.2v.3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div>
+          <p><b>처음 열 때 macOS가 “열 수 없음”이라고 막습니다.</b> 앱이 위험해서가 아니라, 개인 개발자가 만든 앱이라 Apple 개발자 등록(공증)을 아직 하지 않았기 때문입니다.</p>
+          <p>아래 2·3단계로 한 번만 허락하면 다음부터는 바로 열립니다. 내려받은 파일은 <a href="https://github.com/jagari/gamechannel-releases/releases">GitHub 릴리스</a>에서만 받으세요.</p>
+        </div>
+      </div>
+      <ol class="steps">
+        <li><div aria-hidden="true" class="sp drag"><span><img src="assets/icon.png" width="52" height="52" alt="">GameChannel</span><svg viewBox="0 0 40 16"><path d="M2 8h34m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><svg width="52" height="52" viewBox="0 0 52 52"><path d="M4 14a5 5 0 0 1 5-5h10l5 6h19a5 5 0 0 1 5 5v19a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5Z" fill="#3C86D8"/><path d="M4 21h44v18a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5Z" fill="#62A8F0"/></svg>응용 프로그램</span></div><h3>응용 프로그램으로 옮기기</h3><p>내려받은 DMG를 열고 GameChannel을 <b>응용 프로그램</b> 폴더로 끌어다 놓습니다.</p></li>
+        <li><div aria-hidden="true" class="sp"><b>‘GameChannel’을(를) 열 수 없음</b><span class="yes">완료</span><span class="no">휴지통으로 이동</span></div><h3>한 번 열어 보기</h3><p>GameChannel을 엽니다. 열 수 없다는 안내가 나오면 <b>완료</b>를 누릅니다. <b>휴지통으로 이동</b>은 누르지 마세요.</p></li>
+        <li><div aria-hidden="true" class="sp"><b>개인정보 보호 및 보안</b><div class="box">‘GameChannel’이(가) 차단되었습니다.<span class="yes">그래도 열기</span></div></div><h3>그래도 열기</h3><p><b>시스템 설정 → 개인정보 보호 및 보안</b> 아래쪽에서 <b>그래도 열기</b>를 누르고 Mac 암호를 입력합니다.</p></li>
+        <li><div aria-hidden="true" class="sp"><b>게임 엔진 설치 중</b><i class="bar"></i></div><h3>엔진 설치, Steam 로그인</h3><p>앱의 안내에 따라 게임 엔진(약 120MB)을 설치하고 Steam에 로그인하면 준비가 끝납니다.</p></li>
+      </ol>
+      <div class="rosetta">
+        <p><b>Rosetta 2가 필요합니다.</b> 없으면 앱이 알려 주고 바로 설치합니다. 터미널에서 직접 설치할 수도 있습니다.</p>
+        <div class="cmd"><code id="cmd">softwareupdate --install-rosetta</code><button class="btn" type="button" data-copy>복사</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="cards two">
+      <div class="card reveal"><h3>업데이트</h3><p>새 버전이 나오면 앱이 알려 주고, 확인을 누르면 설치됩니다. 바뀐 내용은 <a href="updates.html">업데이트 내역</a>에서 볼 수 있습니다.</p></div>
+      <div class="card reveal"><h3>삭제하기</h3><p>응용 프로그램 폴더에서 GameChannel을 휴지통으로 옮기면 됩니다. 설정과 보틀까지 모두 지우려면 Finder에서 <code>~/Library/Application Support/GameChannel</code> 폴더도 지우세요. <b>보틀 안에 설치한 게임과 세이브도 함께 지워집니다.</b></p></div>
+    </div>
+  </section>

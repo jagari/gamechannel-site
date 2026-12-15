@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>확인된 게임 · GameChannel</title>
+<meta name="description" content="GameChannel로 직접 실행해 본 Windows 게임과 결과. 안 되는 게임도 그대로 적었습니다.">
+<meta name="theme-color" content="#0B0C10">
+<meta property="og:title" content="GameChannel">
+<meta property="og:description" content="이미 산 Steam 게임을 Mac에서. 설정 없이, 안전하게. 무료.">
+<meta property="og:image" content="https://jagari.github.io/gamechannel-site/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jagari.github.io/gamechannel-site/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon.png" sizes="64x64">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/logo.svg" width="30" height="30" alt="">GameChannel</a>
+    <nav aria-label="주요 메뉴">
+      <a href="compatibility.html" aria-current="page">확인된 게임</a><a href="./#safe">안전</a><a href="./#install">설치 방법</a><a href="updates.html">업데이트</a>
+    </nav>
+    <a class="btn primary" data-download href="https://github.com/jagari/gamechannel-releases/releases/latest">다운로드</a>
+  </div>
+</header>
+
+<main>
+  <section class="page-head wrap">
+    <span class="eyebrow">확인된 게임</span>
+    <h1>어떤 게임이 되나요?</h1>
+    <p>개발자가 GameChannel로 직접 설치하고 실행해 본 게임입니다. 안 되는 게임도 숨기지 않고 적습니다. 결과는 Mac과 게임 버전에 따라 달라질 수 있습니다.</p>
+    <p class="meta"><span>시험한 Mac: <span data-machine></span></span><span>마지막 갱신: <span data-updated></span></span></p>
+    <div class="tools">
+      <input class="search" type="search" placeholder="게임 이름으로 찾기" aria-label="게임 이름으로 찾기" data-search>
+      <div class="chips" role="group" aria-label="상태로 거르기">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">전체</button>
+        <button class="chip" type="button" data-filter="play">플레이 확인</button>
+        <button class="chip" type="button" data-filter="menu">메뉴까지 확인</button>
+        <button class="chip" type="button" data-filter="issue">문제 있음</button>
+        <button class="chip" type="button" data-filter="fail">실행 안 됨</button>
+      </div>
+      <span class="count" data-count></span>
+    </div>
+    <div class="records" data-records aria-live="polite"></div>
+
+    <div class="legend">
+      <div><span class="badge play">플레이 확인</span>실제로 게임을 몇 분 이상 해 봤고 큰 문제가 없었습니다.</div>
+      <div><span class="badge menu">메뉴까지 확인</span>켜지고 메뉴는 움직이지만 플레이는 아직 길게 해 보지 않았습니다.</div>
+      <div><span class="badge issue">문제 있음</span>되긴 하지만 화면, 소리, 속도 등에 눈에 띄는 문제가 있습니다.</div>
+      <div><span class="badge fail">실행 안 됨</span>켜지지 않거나 바로 꺼집니다. 이유를 함께 적었습니다.</div>
+    </div>
+
+    <div class="report">
+      <p><b>내 게임 결과를 알려 주세요.</b> 된 게임도, 안 된 게임도 도움이 됩니다. 앱의 피드백 메뉴에서 보내면 실행 기록이 함께 붙습니다.</p>
+      <a class="btn" href="https://github.com/jagari/gamechannel-releases/issues/new?title=%5B%ED%98%B8%ED%99%98%EC%84%B1%5D%20">GitHub에 알리기</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="links"><a href="compatibility.html">확인된 게임</a><a href="updates.html">업데이트 내역</a><a href="https://github.com/jagari/gc-engine">게임 엔진 소스</a><a href="https://github.com/jagari/gamechannel-releases/issues">문제 알리기</a></p>
+    <p>게임 엔진은 오픈소스인 Wine과 DXMT로 만들었습니다.</p>
+    <p>GameChannel은 Valve, Epic Games, GOG, Microsoft, Apple과 관련이 없는 독립 프로젝트입니다. 게임 화면과 표지는 각 게임 제작사의 저작물이며, Steam, Windows, DirectX, Mac 등은 각 회사의 상표입니다.</p>
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>

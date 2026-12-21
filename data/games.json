@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "machine": "Apple M1 Pro · 메모리 16GB · macOS 27.3",
   "games": [
     {
@@ -128,14 +128,14 @@
       "id": "limbus-company",
       "title": "림버스 컴퍼니",
       "aka": "Limbus Company",
-      "status": "fail",
+      "status": "menu",
       "graphics": "DirectX 12 · Unity",
-      "backend": "DXMT, D3DMetal(GPTK 4.0)",
+      "backend": "DXMT",
       "arch": "64비트",
-      "date": "2026-12-15",
-      "app": "0.3.1",
-      "summary": "DXMT로는 창이 열리지만 90초 넘게 검은 화면에서 넘어가지 않고, 게임 기록에 DirectX 12 장치를 만들지 못했다는 오류가 남습니다. Apple D3DMetal(GPTK 4.0)로도 시험했지만 시작 직후 오류로 멈췄습니다. 엔진 쪽 작업이 필요합니다.",
-      "scope": "실행 → 검은 화면(DXMT) · 시작 직후 멈춤(D3DMetal)",
+      "date": "2026-12-21",
+      "app": "0.4.0",
+      "summary": "GC-Engine v1.4.0부터 DXMT로 실행됩니다. 프로젝트 문 로고와 인트로 영상, 경고 화면이 나오고, 로그인과 첫 리소스 다운로드(약 17GB)까지 문제없이 진행됩니다. 로고에서 경고 화면으로 넘어갈 때 잠깐 둘이 겹쳐 보입니다. Apple D3DMetal로 실행하면 진행은 되지만 영상이 나오지 않습니다.",
+      "scope": "인트로 · 로그인 · 리소스 다운로드",
       "shot": "",
       "featured": false
     }
